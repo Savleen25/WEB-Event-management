@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/api/events/{{eventId}}"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "venue": "Innovation Hall, Block C",
+      "time": "11:00 AM"
+    }
+order: 5000

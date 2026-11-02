@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{baseUrl}}/api/events"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "title": "Tech Summit 2026",
+      "description": "Annual technology conference featuring keynote speakers and workshops.",
+      "date": "2026-11-25",
+      "time": "10:00 AM",
+      "venue": "University Main Auditorium",
+      "category": "Technology",
+      "organizer": "Computer Science Society"
+    }
+order: 2000

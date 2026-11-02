@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/api/events/{{eventId}}"
+method: GET
+order: 4000
