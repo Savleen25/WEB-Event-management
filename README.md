@@ -4,7 +4,7 @@ EventHub is a beginner-friendly RESTful backend API built using **Node.js**, **E
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - **Runtime:** Node.js
 - **Framework:** Express.js
@@ -15,7 +15,7 @@ EventHub is a beginner-friendly RESTful backend API built using **Node.js**, **E
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 WEB-EVENT MANAGEMENT/
@@ -38,7 +38,7 @@ WEB-EVENT MANAGEMENT/
 
 ---
 
-## 📋 Event Model Schema
+##  Event Model Schema
 
 | Field | Type | Required | Description |
 |---|---|---|---|
@@ -54,7 +54,7 @@ WEB-EVENT MANAGEMENT/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Prerequisites
 - [Node.js](https://nodejs.org/) (v16.x or newer installed)
@@ -97,16 +97,16 @@ MONGO_URI=mongodb+srv://<username>:<password>@<cluster-address>/eventhub?retryWr
 Once started, the console will display:
 ```text
 ===============================================
-🚀 EventHub Server running on port 5000
-📍 Local URL: http://localhost:5000
-🩺 Health check: http://localhost:5000/api/health
-📌 Events API: http://localhost:5000/api/events
+ EventHub Server running on port 5000
+ Local URL: http://localhost:5000
+ Health check: http://localhost:5000/api/health
+ Events API: http://localhost:5000/api/events
 ===============================================
 ```
 
 ---
 
-## 🌐 API Endpoints Reference
+##  API Endpoints Reference
 
 | Method | Endpoint | Description | Status Code |
 |---|---|---|---|
@@ -120,7 +120,7 @@ Once started, the console will display:
 
 ---
 
-## 📦 Sample Requests & Responses
+##  Sample Requests & Responses
 
 ### 1. Health Check
 - **Endpoint:** `GET http://localhost:5000/api/health`
@@ -271,7 +271,7 @@ Once started, the console will display:
 
 ---
 
-## 🧪 Postman Testing Guide
+##  Postman Testing Guide
 
 Follow this step-by-step workflow to test the API using [Postman](https://www.postman.com/):
 
@@ -338,9 +338,3 @@ Follow this step-by-step workflow to test the API using [Postman](https://www.po
 
 ---
 
-## 🎓 College Assignment & Viva Talking Points
-
-- **MVC / Modular Architecture:** The project separates database configuration (`config/`), data modeling (`models/`), request routing (`routes/`), and business logic (`controllers/`) for clean maintainability and scalability.
-- **RESTful Principles:** Standard HTTP verbs (`GET`, `POST`, `PUT`, `DELETE`) map to CRUD actions, returning appropriate HTTP status codes (`200`, `201`, `400`, `404`, `503`, `500`).
-- **Data Validation & Sanitization:** Schema validation ensures required fields are enforced at both application and database layers.
-- **Security & Hygiene:** Sensitive credentials are isolated via `.env` and kept out of version control with `.gitignore`.
